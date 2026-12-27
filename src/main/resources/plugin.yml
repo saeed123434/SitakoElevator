@@ -1,0 +1,20 @@
+name: SitakoElevator
+version: '1.0.0'
+main: com.sitakoelevator.SitakoElevatorPlugin
+api-version: '1.20'
+author: Sitako
+description: Smooth animated multi-floor elevator plugin with Floor Selector GUI, custom names & descriptions for Paper 1.20.1
+
+commands:
+  elevator:
+    description: Create, edit, and manage Sitako animated elevators
+    aliases: [elev, lift, asansor]
+    usage: /elevator <create|wand|edit|setname|setdesc|seticon|remove|list|gui|reload>
+
+permissions:
+  sitakoelevator.use:
+    description: Allows players to ride elevators and open the Floor Selector GUI
+    default: true
+  sitakoelevator.admin:
+    description: Allows creating, editing, and removing elevator floors
+    default: op

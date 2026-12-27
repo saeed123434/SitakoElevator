@@ -1,0 +1,41 @@
+# ==============================================================================
+# SitakoElevator — Smooth Animated Multi-Floor Elevators (Paper 1.20.1)
+# ==============================================================================
+
+prefix: "<gradient:#00FF5A:#FFD700><bold>✦ SitakoElevator</bold></gradient> <dark_gray>»</dark_gray> "
+
+# Smooth vertical glide animation settings
+animation:
+  # Approximate travel speed in blocks per tick (higher = faster, 0.75 is silky smooth)
+  blocks-per-tick: 0.75
+  # Minimum & maximum ride duration in ticks (20 ticks = 1 second)
+  min-ticks: 12
+  max-ticks: 45
+  # Cooldown between elevator rides in milliseconds (prevents accidental double jump)
+  cooldown-ms: 700
+  # Show emerald & gold 3D spiral helix particles while moving
+  particles: true
+  # Play musical ascending/descending chime notes during ride
+  sounds: true
+  # Show arrival title & subtitle on screen
+  arrival-title: true
+
+# Newbie-friendly hints when standing on an elevator pad
+hints:
+  # Show subtle emerald-gold particle ring around nearby elevator pads
+  pad-ring-particles: true
+  # Show helpful ActionBar hint while standing on an elevator pad
+  actionbar-enabled: true
+  actionbar-format: "<gradient:#00FF5A:#FFD700><bold>✦ {floor_name}</bold></gradient> <dark_gray>|</dark_gray> <green>Space ↑</green> <dark_gray>·</dark_gray> <gold>Shift ↓</gold> <dark_gray>·</dark_gray> <aqua>Right-Click: Floors</aqua>"
+  # Spawn floating 3D TextDisplay label above each elevator pad
+  holograms-enabled: true
+  hologram-height: 2.35
+
+# Default floor settings when creating a new floor
+defaults:
+  description: "Click to ride smoothly to this floor!"
+  icon: "EMERALD_BLOCK"
+  # Allow Jump = Up and Sneak = Down in addition to the Floor Selector GUI
+  allow-jump-sneak: true
+  # Right-clicking the elevator pad opens the Floor Selector GUI
+  right-click-opens-gui: true
