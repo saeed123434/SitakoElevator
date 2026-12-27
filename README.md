@@ -1,47 +1,55 @@
-# SitakoElevator
+<div dir="rtl">
 
-> Smooth animated multi-floor elevator plugin with Floor Selector GUI and custom floor names for Paper 1.20.1.
+# SitakoElevator 🇮🇷
 
-**Version:** `1.0.0` · **Platform:** `Paper 1.20+` · **Java:** `17+` · **Source Files:** `8 main / 1 test`
+> پلاگین آسانسور چندطبقه انیمیشن‌دار با منوی انتخاب طبقه و نام‌گذاری اختصاصی برای Paper 1.20.1
+
+**نسخه:** `1.0.0` · **پلتفرم:** `Paper 1.20+` · **جاوا:** `17+` · **فایل‌های سورس:** `8 اصلی / 1 تست`
 
 ---
 
-## How It Works
+## نحوه کارکرد پلاگین
 
-Links vertically aligned elevator blocks into multi-floor shafts. Players jump or sneak to travel adjacent floors, or right-click to open a Floor Selector GUI displaying custom floor names, descriptions, and smooth animated transitions.
+بلوک‌های آسانسور در یک ستون عمودی را به یک شفت چندطبقه متصل می‌کند. بازیکنان می‌توانند با پریدن/نشستن بین طبقات جابه‌جا شوند یا با راست‌کلیک، منوی انتخاب طبقه را با نام و توضیحات هر طبقه باز کنند.
 
-## Key Features
+## ویژگی‌های کلیدی
 
-- Multi-floor vertical shafts with custom floor names and descriptions.
-- Interactive Floor Selector GUI alongside classic jump/sneak floor travel.
-- Smooth visual/audio transitions and safe destination checks.
+- پشتیبانی از طبقات نامحدود با نام و توضیحات دلخواه برای هر طبقه.
+- منوی گرافیکی انتخاب طبقه علاوه بر حرکت سریع با Jump و Sneak.
+- انیمیشن نرم، افکت صوتی و بررسی ایمنی مقصد.
 
-## Commands
+## دستورات (Commands)
 
-| Command | Usage | Description |
+| دستور | نحوه استفاده | توضیح |
 | :--- | :--- | :--- |
 | `/elevator` | `/elevator <create|wand|edit|setname|setdesc|seticon|remove|list|gui|reload>` | Create, edit, and manage Sitako animated elevators |
 
-## Permissions
+## دسترسی‌ها (Permissions)
 
-| Permission Node | Default | Description |
+| نود دسترسی | پیش‌فرض | توضیح |
 | :--- | :---: | :--- |
 | `sitakoelevator.use` | `true` | Allows players to ride elevators and open the Floor Selector GUI |
 | `sitakoelevator.admin` | `op` | Allows creating, editing, and removing elevator floors |
 
-## Configuration & Integrations
+## تنظیمات و پیش‌نیازها
 
-- `config.yml` sections: `prefix`, `animation`, `hints`, `defaults`
+- بخش‌های `config.yml`: `prefix`، `animation`، `hints`، `defaults`
 
-## Build & Installation
+## بیلد و نصب (Build & Install)
+
+</div>
 
 ```bash
 mvn clean package
 ```
 
-1. Copy the compiled JAR from `target/` into your server's `plugins/` folder.
-2. Restart the server to generate default configuration files.
+<div dir="rtl">
+
+1. فایل `.jar` ساخته‌شده را از پوشه `target/` به پوشه `plugins/` سرور خود منتقل کنید.
+2. سرور را ری‌استارت کنید تا فایل‌های تنظیمات پیش‌فرض ساخته شوند.
 
 ---
 
-*Part of the **TakoMC / Sitako** custom Minecraft plugin suite.*
+ساخته‌شده با ❤️ توسط **saeed1234** 🇮🇷 — توسعه‌دهنده پلاگین‌های اختصاصی ماینکرفت (**TakoMC / Sitako**)
+
+</div>
